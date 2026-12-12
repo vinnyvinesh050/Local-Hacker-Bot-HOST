@@ -46,9 +46,9 @@ except ValueError:
     logger.error("OWNER_ID or ADMIN_ID must be valid integers!")
     raise
 
-YOUR_USERNAME = '@Vinnyvinesh'
-UPDATE_CHANNEL = 'https://t.me/LocalHacker_bot'
-YOUTUBE_CHANNEL = 'https://youtube.com/@toonworld-u9e?si=tTFdOicougr8JGKd'
+YOUR_USERNAME = '@Hackerwibes9'
+UPDATE_CHANNEL = 'https://t.me/geniushackertools'
+YOUTUBE_CHANNEL = 'https://youtube.com/@geniushacker29'
 CHANNEL_USERNAME = '@' + UPDATE_CHANNEL.rstrip('/').split('/')[-1]
 
 BASE_DIR = Path(__file__).parent.absolute()
@@ -303,7 +303,7 @@ def get_admin_panel_keyboard():
 
 def build_welcome_text(user_id: int, full_name: str) -> str:
     return f"""╔═══════════════════════╗
-    🚀 <b>LOCAL HACKER HOST</b> 🚀
+    🚀 <b>GENIUS HOSTBOT</b> 🚀
     ⚡ <i>Script Runner Bot</i>
 ╚═══════════════════════╝
 
@@ -329,7 +329,7 @@ def build_welcome_text(user_id: int, full_name: str) -> str:
 📢 <b>Updates:</b> {UPDATE_CHANNEL}
 🎥 <b>YouTube:</b> {YOUTUBE_CHANNEL}
 
-⚡ <b>Developed by</b> Vinnyvinesh (Local Hacker)
+⚡ <b>Developed by</b> Aditya (Genius Hacker)
 🔒 <b>Version:</b> 2.0"""
 
 @dp.message(Command("start"))
